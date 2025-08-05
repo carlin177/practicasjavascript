@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p {
+            border: 1px solid red; 
+            padding : 10px;
+            font-size : 18px;
+            font-weight : bold;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Presidentes Argentinos</h1>
+    <div id="divv">
+       
+    </div>
+    <img src = "guitarra.jpg" width="50px" height="50px">
+    
+
+    <script>
+        let utiles = ["mochila","carpeta","lapicera"];
+      
+        for (let i = 0 ; i < utiles.length ; i++){
+            let mostUtiles = utiles[i]
+            console.log(mostUtiles);
+            
+        }
+
+
+
+
+
+
+
+        let miDiv = document.getElementById("divv");
+        let presidentes = ["milei","menem","alfonsin","de la rua","peron"];
+        let mostrarPresi;
+        let nuevoParrafo ;
+        let nuevoImg ;
+        let imagenes = ["milei.jpg","menem.jpg","alfonsin.jpg","delarua.jpg","peron.jpg"];
+
+
+        for (let i = 0 ; i < presidentes.length;i++){
+             mostrarPresi = presidentes[i];
+
+             nuevoParrafo = document.createElement("p"); //creamos un parrafo a traves de javascript
+
+            nuevoParrafo.textContent = mostrarPresi;
+
+            miDiv.appendChild(nuevoParrafo); // agregamos un elemento al div
+
+            nuevoImg = document.createElement("img");
+
+            miDiv.appendChild(nuevoImg);
+
+            nuevoImg.src = imagenes[i];
+
+            nuevoImg.width=50
+
+            nuevoImg.height=50
+        }
+
+    </script>
+</body>
+</html>
